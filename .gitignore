@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+*.pem
+*.key
+WIP.md
+PLAN.md
+LEARNINGS.md
+.vercel
